@@ -1,0 +1,2 @@
+# Credit Card Fraud Detection
+Fraud is a multi-billion dollar menace for most if not all businesses, across various industries. In 2024 alone, over 1.03 trillion dollars was lost to different online scams globally. Hence it is up to businesses to ensure that their businesses are safe by building fraud detection systems that spot and stop suspicious behaviour in real time without disrupting legitimate transactions.
